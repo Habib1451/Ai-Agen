@@ -1,0 +1,6 @@
+{
+  "name": "সাথী AI",
+  "description": "An intelligent Bengali and English AI assistant that listens, answers, analyzes images, and performs real device actions like setting alarms, timers, calling, messaging, notes, and web search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
